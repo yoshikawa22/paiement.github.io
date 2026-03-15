@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moyens de paiement en ligne</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #0066cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #004080;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0066cc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    canvas {
+      max-width: 600px;
+      margin: 20px auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Moyens de paiement en ligne : Panorama complet</h1>
+    <p>Cartes, portefeuilles électroniques, crypto-monnaies et innovations</p>
+  </header>
+
+  <nav>
+    <a href="#types">Types</a>
+    <a href="#acteurs">Acteurs</a>
+    <a href="#avantages">Avantages/Inconvénients</a>
+    <a href="#securite">Sécurité</a>
+    <a href="#tendances">Tendances</a>
+    <a href="#juridique">Cadre juridique</a>
+    <a href="#bonnes-pratiques">Bonnes pratiques</a>
+    <a href="#graphique">Graphique</a>
+  </nav>
+
+  <section id="types">
+    <h2>Types de moyens de paiement</h2>
+    <ul>
+      <li><strong>Cartes bancaires</strong> : Visa, Mastercard, American Express.</li>
+      <li><strong>Portefeuilles électroniques</strong> : PayPal, Apple Pay, Google Pay, Alipay.</li>
+      <li><strong>Virements bancaires et prélèvements</strong> : SEPA, SWIFT.</li>
+      <li><strong>Crypto-monnaies</strong> : Bitcoin, Ethereum, stablecoins.</li>
+      <li><strong>Paiement mobile</strong> : M-Pesa, Orange Money.</li>
+    </ul>
+  </section>
+
+  <section id="acteurs">
+    <h2>Principaux acteurs</h2>
+    <p>Les leaders mondiaux incluent <strong>PayPal</strong>, <strong>Stripe</strong>, <strong>Apple Pay</strong>, <strong>Google Pay</strong>, <strong>Alipay</strong> et <strong>M-Pesa</strong>.</p>
+  </section>
+
+  <section id="avantages">
+    <h2>Avantages et inconvénients</h2>
+    <table>
+      <tr>
+        <th>Méthode</th>
+        <th>Avantages</th>
+        <th>Inconvénients</th>
+      </tr>
+      <tr>
+        <td>Carte bancaire</td>
+        <td>Rapidité, acceptée partout</td>
+        <td>Fraude possible, frais</td>
+      </tr>
+      <tr>
+        <td>Portefeuille électronique</td>
+        <td>Simplicité, intégration mobile</td>
+        <td>Dépendance aux plateformes</td>
+      </tr>
+      <tr>
+        <td>Virement bancaire</td>
+        <td>Sécurité, traçabilité</td>
+        <td>Lenteur, frais internationaux</td>
+      </tr>
+      <tr>
+        <td>Crypto-monnaie</td>
+        <td>Décentralisation, anonymat</td>
+        <td>Volatilité, adoption limitée</td>
+      </tr>
+      <tr>
+        <td>Paiement mobile</td>
+        <td>Accessibilité, inclusion financière</td>
+        <td>Dépendance au réseau mobile</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="securite">
+    <h2>Sécurité</h2>
+    <ul>
+      <li><strong>Authentification forte</strong> (DSP2, 2FA, biométrie).</li>
+      <li><strong>Chiffrement SSL/TLS</strong>.</li>
+      <li><strong>Normes PCI-DSS</strong>.</li>
+      <li><strong>Surveillance antifraude</strong>.</li>
+    </ul>
+  </section>
+
+  <section id="tendances">
+    <h2>Tendances et innovations</h2>
+    <ul>
+      <li>Paiement mobile et sans contact (NFC, QR code).</li>
+      <li>Biométrie (empreinte digitale, reconnaissance faciale).</li>
+      <li>Open Banking et API bancaires.</li>
+      <li>IA pour la détection de fraude.</li>
+    </ul>
+  </section>
+
+  <section id="juridique">
+    <h2>Cadre juridique et réglementaire</h2>
+    <ul>
+      <li><strong>RGPD</strong> : protection des données personnelles.</li>
+      <li><strong>DSP2</strong> : authentification forte et open banking.</li>
+      <li><strong>AML/KYC</strong> : lutte contre le blanchiment.</li>
+    </ul>
+  </section>
+
+  <section id="bonnes-pratiques">
+    <h2>Bonnes pratiques</h2>
+    <ul>
+      <li>Utiliser des mots de passe forts et uniques.</li>
+      <li>Activer l’authentification à deux facteurs.</li>
+      <li>Vérifier la fiabilité des sites marchands.</li>
+      <li>Mettre à jour régulièrement ses applications.</li>
+      <li>Surveiller ses relevés bancaires.</li>
+    </ul>
+  </section>
+
+  <section id="graphique">
+    <h2>Répartition des moyens de paiement en ligne (2025)</h2>
+    <canvas id="paiementChart"></canvas>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 - Panorama des moyens de paiement en ligne</p>
+  </footer>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    const ctx = document.getElementById('paiementChart').getContext('2d');
+    const paiementChart = new Chart(ctx, {
+      type: 'pie',
+      data: {
+        labels: ['Cartes bancaires', 'Portefeuilles électroniques', 'Virements bancaires', 'Crypto-monnaies', 'Paiement mobile'],
+        datasets: [{
+          data: [40, 30, 15, 10, 5],
+          backgroundColor: ['#0066cc', '#00cc99', '#ff9933', '#cc0066', '#9999ff']
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: {
+            position: 'bottom'
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
